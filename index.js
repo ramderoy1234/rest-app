@@ -11,6 +11,12 @@ const app = express();
 app.use(express.json());
 
 // API Routes
+
+app.get("/", (req, res) => {
+  res.send("Backend is running correctly");
+});
+
+
 app.use("/api", apiRoutes);
 
 // Error Middleware
